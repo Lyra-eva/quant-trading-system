@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据
+data/*.csv
+data/*.parquet
+*.db
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# 日志
+*.log
+
+# OpenClaw (工作区特有)
+../.clawdhub/
+../.clawhub/
+../.openclaw/
+../AGENTS.md
+../HEARTBEAT.md
+../IDENTITY.md
+../MEMORY.md
+../SOUL.md
+../TOOLS.md
+../USER.md
+../skills/
+../docs/
+../memory/

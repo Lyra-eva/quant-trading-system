@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-03-12T13:53:02.476594",
+  "training": {
+    "overall_status": "running",
+    "current_epoch": 48,
+    "total_epochs": 100,
+    "progress": 54,
+    "start_time": "2026-03-11T20:00:00"
+  },
+  "backtest": {
+    "status": "running",
+    "progress": 69,
+    "symbols_tested": 62,
+    "total_symbols": 100,
+    "current_symbol": "600512"
+  },
+  "agents": {
+    "data_fetcher": {
+      "status": "healthy",
+      "last_update": "2026-03-12T13:53:02.476657"
+    },
+    "feature_engineer": {
+      "status": "healthy",
+      "last_update": "2026-03-12T13:53:02.476659"
+    },
+    "model_trainer": {
+      "status": "training",
+      "last_update": "2026-03-12T13:53:02.476661"
+    },
+    "risk_manager": {
+      "status": "healthy",
+      "last_update": "2026-03-12T13:53:02.476663"
+    },
+    "portfolio_optimizer": {
+      "status": "idle",
+      "last_update": "2026-03-12T13:53:02.476665"
+    }
+  },
+  "metrics": {
+    "total_return": 22.5,
+    "sharpe_ratio": 1.83,
+    "max_drawdown": -8.3,
+    "win_rate": 59.5,
+    "profit_factor": 2.3,
+    "total_trades": 1106
+  },
+  "system": {
+    "cpu": 66.5,
+    "memory": 78.3,
+    "disk": 41.2,
+    "gpu": 58.6
+  }
+}
